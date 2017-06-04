@@ -1,4 +1,4 @@
-# General Overview
+## General Overview
 The client is where the majority of the operations take place. Because I don't have a great server set-up, at most the server will provide basic syncing between devices. Most of the logic and such will happen on the client.The general functionality of this application is similar to that of a normal task manager. Tasks can be created, modified, completed, and deleted by the user. These tasks contain fields for various pieces of additional information besides the title of the task such as due date, priority, duration etc. What sets this application apart is that it will take the given tasks and suggest when would be the best time to complete them. These decisions are made based on the information given in the tasks and additional information provided by the user concerning when they can or cannot work on tasks. The primary purpose of this application is to aide people in deciding efficiently when to do their tasks, as well as if they have the time available to take on additional tasks. 
 
 ## Task List
