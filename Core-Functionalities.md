@@ -3,4 +3,5 @@
 - have app auto suggest/organize when to work on tasks to have them completed by a given due date
 - be able to easily rework schedule if something is added last minute
 - very fast and easy to add tasks
+    - should use a common fragment that can be accessed from most places
 - have app schedule in things that often get pushed to the side (reading, spending time with family, haircut, dentist, etc. by having "goal" type. i.e. "I want to spend this much time doing something this [day, week, month, year]"
